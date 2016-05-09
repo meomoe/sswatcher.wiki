@@ -23,16 +23,16 @@ Here is a list of all supported commands. Please note that all commands are curr
 - `update <port> <password> [datacap]`  
    Behaves the same as `add`. Exists for semantic purposes.
 
-- `update_limit <port> <datacap>`  
+- `limit <port> <datacap>`  
    Updates the `datacap` (bytes) for user at `port`. The specified port has to be maintained by sswatcher.
 
-- `update_limit_all <datacap>`  
+- `limit_all <datacap>`  
    Updates the `datacap` for all users.
 
-- `reset_usage <port>`  
+- `reset <port>`  
    Resets the usage statistics for user at `port` to 0.
 
-- `reset_usage_all`  
+- `reset_all`  
    Resets all users' usage statistics to 0.
 
 - `remove <port>`  
@@ -41,19 +41,19 @@ Here is a list of all supported commands. Please note that all commands are curr
 - `load`  
    Loads sswatcher configuration from standard input.
 
-- `load_file <filename>`  
+- `load <filename>`  
    Loads sswatcher configuration file at `filename`.
 
-- `export_file <file>`  
+- `export <file>`  
    Exports sswatcher configuration and statistics to `file`.
 
-- `default_datacap`
+- `dlim` or `default_limit`
    Prints the default data cap in bytes.
 
-- `set_default_datacap <datacap>`  
+- `dlim <datacap>` or `default_limit <datacap>`  
    Sets the default datacap to `datacap` (bytes).
 
-- `version`  
+- `ver` or `version`  
    Prints sswatcher version.
 
 
