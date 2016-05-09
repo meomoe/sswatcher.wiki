@@ -6,6 +6,8 @@ You can optionally prefix each command with two hyphens ("--") for clarity. For 
 
     sswatcher --stat
 
+To see how you can specify data limit in different units, see [[sswatcher Unit Convention|sswatcher-Unit-Convention]].
+
 
 ## Commands
 
@@ -18,13 +20,13 @@ Here is a list of all supported commands. Please note that all commands are curr
    Shows current usage data
 
 - `add <port> <password> [datacap]`  
-   Adds `port` with `password` to Shadowsocks. Optionally, you can specify `datacap` in bytes for this user.
+   Adds `port` with `password` to Shadowsocks. Optionally, you can specify `datacap` ([[in gigabytes by default|sswatcher-Unit-Convention]]) for this user.
 
 - `update <port> <password> [datacap]`  
    Behaves the same as `add`. Exists for semantic purposes.
 
 - `limit <port> <datacap>`  
-   Updates the `datacap` (bytes) for user at `port`. The specified port has to be maintained by sswatcher.
+   Updates the `datacap` for user at `port`. The specified port has to be maintained by sswatcher.
 
 - `limit_all <datacap>`  
    Updates the `datacap` for all users.
@@ -41,17 +43,17 @@ Here is a list of all supported commands. Please note that all commands are curr
 - `load`  
    Loads sswatcher configuration from standard input.
 
-- `load <filename>`  
-   Loads sswatcher configuration file at `filename`.
+- `load <file_path>`  
+   Loads sswatcher configuration file at `file_path`.
 
-- `export <file>`  
-   Exports sswatcher configuration and statistics to `file`.
+- `export <file_path>`  
+   Exports sswatcher configuration and statistics to `file_path`.
 
-- `dlim` or `default_limit`
-   Prints the default data cap in bytes.
+- `dlim` or `default_limit`  
+   Prints the default data cap.
 
 - `dlim <datacap>` or `default_limit <datacap>`  
-   Sets the default datacap to `datacap` (bytes).
+   Sets the default datacap to `datacap`.
 
 - `ver` or `version`  
    Prints sswatcher version.
@@ -59,8 +61,12 @@ Here is a list of all supported commands. Please note that all commands are curr
 
 The following instructions **requires** superuser privilege:
 
-- `start [user <run_as_user>] `  
-   Starts Shadowsocks server `ssserver` and sswatcher daemon `sswatcherd`. If `run_as_user` is specified, `sswatcherd` will drop privileges to run_as_user after it is started.
+- `start [user <run_as_user>] [config <file_path>]`
+
+   Starts Shadowsocks server `ssserver` and sswatcher daemon `sswatcherd`.
+
+   - If `run_as_user` is specified, `sswatcherd` will drop privileges to run_as_user after it is started. Otherwise, `sswatcherd` will drop its privileges to the logged-in user.  
+   - If `file_path` is specified, `sswatcher` will load `ssserver` with this config file.
 
 - `stop`
 - `restart`
