@@ -1,5 +1,11 @@
 Welcome to the sswatcher wiki!
 
-- [sswatcher Usage Reference](https://github.com/meomoe/sswatcher/wiki/sswatcher-Usage-Reference)
+Here are a few topics about sswatcher.
 
-- [sswatcher Future Plans](https://github.com/meomoe/sswatcher/wiki/sswatcher-Future-Plans)
+- [[sswatcher Usage Reference|sswatcher-Usage-Reference]]
+
+- [[sswatcher Unit Convention|sswatcher-Unit-Convention]]
+
+---
+
+- [[sswatcher Future Plans|sswatcher-Future-Plans]]
