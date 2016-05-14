@@ -49,6 +49,9 @@ Here is a list of all supported commands. Please note that all commands are curr
 - `export <file_path>`  
    Exports sswatcher configuration and statistics to `file_path`.
 
+- `export_users <file_path>`  
+   Exports the sswatcher user list to `file_path`.
+
 - `dlim` or `default_limit`  
    Prints the default data cap.
 
